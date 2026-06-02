@@ -14,6 +14,9 @@ const db = require('./db');
 const authRoutes = require('./routes/auth');
 app.use('/auth', authRoutes);
 
+const movimientosRoutes = require('./routes/movimientos');
+app.use('/movimientos', movimientosRoutes);
+
 // TABLA USERS
 db.run(`
   CREATE TABLE IF NOT EXISTS users (
